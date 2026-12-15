@@ -95,9 +95,6 @@ The deterministic harness measures chunk hashing, local CAS publication, manifes
 - [Project plan](docs/PROJECT_PLAN.md)
 - [Architecture and failure windows](docs/ARCHITECTURE.md)
 - [Relational model](docs/ER_DIAGRAM.md)
-- [Interview guide](docs/INTERVIEW_GUIDE.md)
-- [Resume bullets](docs/RESUME_BULLETS.md)
-- [SDE-1 audit](SDE1_AUDIT.md)
 
 ## Limits
 
