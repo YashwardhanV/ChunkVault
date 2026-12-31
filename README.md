@@ -80,7 +80,7 @@ npm install
 npm run dev
 ```
 
-The Vite server proxies `/api` to port 8080. Run `mvn verify` for unit and Testcontainers PostgreSQL integration tests. Integration tests automatically skip when Docker is unavailable.
+The Vite server proxies `/api` to port 8080. Run `mvn verify` for unit and Testcontainers PostgreSQL integration tests. Integration tests require a running Docker daemon and fail without one.
 
 ## Benchmark
 

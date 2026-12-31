@@ -42,7 +42,7 @@ import java.util.concurrent.Future;
 import static org.assertj.core.api.Assertions.assertThat;
 
 @SpringBootTest
-@Testcontainers(disabledWithoutDocker = true)
+@Testcontainers
 class StorageLifecycleIntegrationTest {
     private static final Path STORAGE_ROOT = createStorageRoot();
 
